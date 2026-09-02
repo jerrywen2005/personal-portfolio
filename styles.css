@@ -1,0 +1,309 @@
+/*
+  Color palette: "Indigo Sky"
+  Source: https://coolors.co/eef2ff-1e1b4b-4f46e5-0ea5e9-64748b
+  Background: light indigo tint (#EEF2FF), text: deep indigo (#1E1B4B),
+  primary accent: indigo (#4F46E5), secondary accent: sky blue (#0EA5E9),
+  muted text: slate gray (#64748B).
+
+  Fonts: Poppins (headings) + Inter (body) via Google Fonts, imported in index.html <head>.
+*/
+
+:root {
+  --color-bg: #eef2ff;
+  --color-bg-card: #ffffff;
+  --color-text: #1e1b4b;
+  --color-muted: #64748b;
+  --color-primary: #4f46e5;
+  --color-accent: #0ea5e9;
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  margin: 0 0 0.5rem 0;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+/* ---------- Header / Nav ---------- */
+
+.site-header {
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-bg) 100%);
+  padding: 1.5rem 2rem 3rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-text);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.25);
+  flex-shrink: 0;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+}
+
+.tagline {
+  color: var(--color-muted);
+  max-width: 55ch;
+}
+
+.hero-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-secondary:hover {
+  color: var(--color-primary);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.15);
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.section h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+#about p {
+  max-width: 70ch;
+  color: var(--color-text);
+}
+
+/* ---------- Classes ---------- */
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: var(--color-bg-card);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  flex: 1 1 220px;
+  box-shadow: 0 4px 14px rgba(30, 27, 75, 0.08);
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.badge {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* ---------- Skills ---------- */
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-tag {
+  background-color: var(--color-bg-card);
+  border: 1px solid rgba(79, 70, 229, 0.25);
+  color: var(--color-text);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(30, 27, 75, 0.06);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background-color: var(--color-text);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.5rem 2rem;
+  margin-top: 2rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 0.75rem 0;
+}
+
+.footer-links a {
+  color: #c7d2fe;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.copyright {
+  color: #a5b4fc;
+  font-size: 0.85rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-links {
+    justify-content: center;
+  }
+}
