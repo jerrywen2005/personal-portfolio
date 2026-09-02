@@ -195,17 +195,17 @@ a:hover {
 /* ---------- Classes ---------- */
 
 .card-grid {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   gap: 1.25rem;
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
   background-color: var(--color-bg-card);
   border-radius: 12px;
   padding: 1.25rem 1.5rem;
-  flex: 1 1 220px;
   box-shadow: 0 4px 14px rgba(30, 27, 75, 0.08);
   transition: transform 0.15s ease;
 }
@@ -229,6 +229,18 @@ a:hover {
   font-size: 0.95rem;
 }
 
+.card p + p {
+  margin-top: 0.35rem;
+}
+
+.card p.card-term {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  opacity: 0.75;
+}
+
 .card h3:last-child {
   margin-bottom: 0;
 }
@@ -247,17 +259,17 @@ a:hover {
 /* ---------- Projects ---------- */
 
 .project-grid {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
   gap: 1.25rem;
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   background-color: var(--color-bg-card);
   border-radius: 12px;
   padding: 1.5rem 1.75rem;
-  flex: 1 1 280px;
   box-shadow: 0 4px 14px rgba(30, 27, 75, 0.08);
   transition: transform 0.15s ease;
 }
@@ -291,7 +303,8 @@ a:hover {
 
 .project-link {
   display: inline-block;
-  margin-top: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
   font-weight: 600;
   font-size: 0.9rem;
   color: var(--color-accent);
