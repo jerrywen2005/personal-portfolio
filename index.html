@@ -23,6 +23,7 @@
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#classes">Classes</a></li>
+          <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -37,13 +38,16 @@
         <div class="hero-text">
           <h1>Hi, I'm Jerry Wen 👋</h1>
           <p class="tagline">
-            Senior at UNC-Chapel Hill studying Computer Science &amp; Statistics and Analytics.
-            I build backend &amp; full-stack web systems, and I love turning
-            gnarly logic and math problems into clean, working software.
+            Senior double majoring in Computer Science and Statistics &amp;
+            Analytics at UNC-Chapel Hill. I build backend &amp; full-stack web
+            systems &mdash; most recently through a 30-week software
+            engineering internship at Apple, shipping production tools with
+            FastAPI, React, PostgreSQL, and Redis.
           </p>
           <div class="hero-links">
-            <a href="mailto:jerrywen2005@gmail.com" class="btn btn-primary">Say Hello</a>
+            <a href="mailto:jhwen@unc.edu" class="btn btn-primary">Say Hello</a>
             <a href="https://github.com/jerrywen2005" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/wen-jerry" class="btn btn-secondary" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
       </section>
@@ -54,13 +58,19 @@
         <h2>About Me</h2>
         <p>
           I'm a senior at the University of North Carolina at Chapel Hill,
-          double majoring in Computer Science and Statistics &amp; Analytics.
-          Academically, I'm drawn to developing backend and full-stack web
-          solutions, solving complex logic and math problems, and learning how
-          different software engineering processes and teams operate in
-          practice. Most recently, I interned at Apple from January to August
-          2026, where I worked on backend and full-stack software engineering
-          systems.
+          double majoring in Computer Science and Statistics &amp; Analytics
+          (GPA 3.71/4). Academically, I'm drawn to developing backend and
+          full-stack web solutions, solving complex logic and math problems,
+          and learning how different software engineering processes and teams
+          operate in practice.
+        </p>
+        <p>
+          Most recently, I completed a 30-week software engineering
+          internship at Apple, where I shipped a cloud-native dashboard using
+          FastAPI, React, and PostgreSQL that cut API onboarding time from
+          weeks to minutes, migrated a data layer to Redis to resolve a
+          production concurrency bottleneck, and owned the full SDLC from
+          requirements through post-launch support.
         </p>
         <p>
           Outside of the classroom (and the terminal), you can usually find me
@@ -74,43 +84,115 @@
         <h2>Relevant Coursework</h2>
         <div class="card-grid">
           <div class="card">
-            <h3>COMP 426</h3>
+            <h3>COMP 426 <span class="badge">In Progress</span></h3>
             <p>Modern Web Programming</p>
           </div>
           <div class="card">
-            <h3>COMP 423</h3>
-            <p>Foundations of Algorithms</p>
+            <h3>Data Structures &amp; Algorithms</h3>
           </div>
           <div class="card">
-            <h3>COMP 523 <span class="badge">In Progress</span></h3>
-            <p>Software Engineering Laboratory</p>
+            <h3>Foundations of Software Engineering</h3>
           </div>
           <div class="card">
-            <h3>COMP 550</h3>
-            <p>Algorithms and Analysis</p>
+            <h3>Systems Programming</h3>
           </div>
           <div class="card">
-            <h3>COMP 455 <span class="badge">In Progress</span></h3>
-            <p>Models of Languages and Computation</p>
+            <h3>Data Science</h3>
+          </div>
+          <div class="card">
+            <h3>Linear Algebra</h3>
+          </div>
+          <div class="card">
+            <h3>Optimization</h3>
+          </div>
+          <div class="card">
+            <h3>Discrete Mathematics</h3>
+          </div>
+          <div class="card">
+            <h3>Probability</h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <h3>Healthy Diet Finder</h3>
+            <p class="project-meta">Full-Stack Web Application &middot; Jun&ndash;Aug 2025</p>
+            <ul>
+              <li>Built a full-stack app with FastAPI, Angular, PostgreSQL, and SQLAlchemy.</li>
+              <li>Integrated Google Maps, Nutritionix, and OpenAI APIs for restaurant suggestions and meal planning.</li>
+              <li>Implemented authentication, user history, and Docker-based containerization.</li>
+            </ul>
+          </div>
+          <div class="project-card">
+            <h3>SmartStudy</h3>
+            <p class="project-meta">Full-Stack Team Project, CSXL @ UNC &middot; Jan&ndash;May 2025</p>
+            <ul>
+              <li>Collaborated on an AI-powered study platform built with FastAPI and SQLAlchemy.</li>
+              <li>Developed Angular/RxJS components for conversational Q&amp;A and TA dashboards.</li>
+              <li>Delivered using Agile/DevOps workflows with CI/CD, Docker, and Kubernetes (OKD).</li>
+            </ul>
+          </div>
+          <div class="project-card">
+            <h3>Premier League Player Value Analysis</h3>
+            <p class="project-meta">End-to-End ML Pipeline &middot; Mar&ndash;May 2025</p>
+            <ul>
+              <li>Built an ML pipeline classifying 160 Premier League players' valuation using performance and salary data.</li>
+              <li>Evaluated Logistic Regression, Random Forest, and SVM models using GridSearchCV.</li>
+            </ul>
           </div>
         </div>
       </section>
 
       <section id="skills" class="section">
         <h2>Skills &amp; Tools</h2>
+
+        <h3 class="skills-subheading">Languages</h3>
         <div class="skills-list">
-          <span class="skill-tag">Java</span>
           <span class="skill-tag">Python</span>
-          <span class="skill-tag">C / C++</span>
-          <span class="skill-tag">JavaScript / TypeScript</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">TypeScript / JavaScript</span>
           <span class="skill-tag">HTML &amp; CSS</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Swift</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">R</span>
+        </div>
+
+        <h3 class="skills-subheading">Frameworks</h3>
+        <div class="skills-list">
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">Flask</span>
           <span class="skill-tag">React</span>
-          <span class="skill-tag">Node.js / Express</span>
-          <span class="skill-tag">SQL / PostgreSQL</span>
-          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">Angular</span>
+          <span class="skill-tag">SwiftUI</span>
+        </div>
+
+        <h3 class="skills-subheading">Developer Tools</h3>
+        <div class="skills-list">
           <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Kubernetes</span>
+          <span class="skill-tag">Redis</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">GitHub Actions</span>
+          <span class="skill-tag">CI/CD</span>
+          <span class="skill-tag">PostgreSQL</span>
           <span class="skill-tag">Linux</span>
-          <span class="skill-tag">Vercel</span>
+          <span class="skill-tag">DBeaver</span>
+        </div>
+
+        <h3 class="skills-subheading">Libraries</h3>
+        <div class="skills-list">
+          <span class="skill-tag">SQLAlchemy</span>
+          <span class="skill-tag">Pydantic</span>
+          <span class="skill-tag">RxJS</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">NumPy</span>
+          <span class="skill-tag">Matplotlib</span>
+          <span class="skill-tag">scikit-learn</span>
+          <span class="skill-tag">XGBoost</span>
         </div>
       </section>
     </main>
@@ -118,8 +200,9 @@
     <footer id="contact" class="site-footer">
       <p>Let's connect!</p>
       <div class="footer-links">
-        <a href="mailto:jerrywen2005@gmail.com">Email</a>
+        <a href="mailto:jhwen@unc.edu">Email</a>
         <a href="https://github.com/jerrywen2005" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/wen-jerry" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <p class="copyright">&copy; 2026 Jerry Wen</p>
     </footer>

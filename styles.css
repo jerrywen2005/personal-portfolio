@@ -122,6 +122,7 @@ a:hover {
 
 .hero-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-top: 1.5rem;
 }
@@ -194,6 +195,7 @@ a:hover {
 .card-grid {
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 1.25rem;
 }
 
@@ -225,6 +227,10 @@ a:hover {
   font-size: 0.95rem;
 }
 
+.card h3:last-child {
+  margin-bottom: 0;
+}
+
 .badge {
   background-color: var(--color-accent);
   color: #ffffff;
@@ -236,7 +242,65 @@ a:hover {
   letter-spacing: 0.03em;
 }
 
+/* ---------- Projects ---------- */
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.project-card {
+  background-color: var(--color-bg-card);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  flex: 1 1 280px;
+  box-shadow: 0 4px 14px rgba(30, 27, 75, 0.08);
+  transition: transform 0.15s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-card h3 {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+.project-meta {
+  margin: 0 0 0.75rem 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.project-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+.project-card li + li {
+  margin-top: 0.4rem;
+}
+
 /* ---------- Skills ---------- */
+
+.skills-subheading {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+  margin: 1.75rem 0 0.75rem 0;
+}
+
+.skills-subheading:first-of-type {
+  margin-top: 0;
+}
 
 .skills-list {
   display: flex;
