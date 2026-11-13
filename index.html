@@ -74,6 +74,12 @@
           requirements through post-launch support.
         </p>
         <p>
+          This semester, I'm the tech lead for Nora, a research policy
+          navigator built for UNC Research, where I lead a 4-person team
+          building a FastAPI, React/TypeScript, and PostgreSQL/pgvector app
+          that gives UNC researchers cited answers to policy questions.
+        </p>
+        <p>
           Outside of the classroom, you can usually find me
           playing soccer, lifting weights, or out on a hike. I'm always
           looking to pick up a new hobby or explore somewhere I haven't been
@@ -174,10 +180,12 @@
             <h3>Software Engineering Intern</h3>
             <p class="project-meta">Apple Inc. &middot; Jan&ndash;Aug 2026</p>
             <ul>
-              <li>Shipped a cloud-native dashboard using FastAPI, React, and PostgreSQL, cutting API onboarding time from weeks to minutes.</li>
-              <li>Resolved a critical production bottleneck by migrating the data layer to Redis, eliminating thread concurrency issues.</li>
-              <li>Owned the full 30-week SDLC: requirements gathering, design, QA testing, deployment, and post-launch support.</li>
-              <li>Contributed to the design of a Model Context Protocol (MCP) server architecture for infrastructure scaling.</li>
+              <li>Shipped a cloud-native dashboard using FastAPI, React, and PostgreSQL for self-service API onboarding, with route-level approvals, usage telemetry, and audit logs, cutting onboarding time from weeks to minutes (4 weeks down to as little as 10).</li>
+              <li>Resolved a critical production bottleneck by migrating the data layer to Redis, eliminating thread concurrency issues and random authorization failures across 8 worker processes, each previously holding its own in-memory cache, with a shared cache that refreshes without pod restarts.</li>
+              <li>Owned the full 30-week SDLC: requirements gathering, design specs, QA testing, deployment, and post-launch support, including a Kubernetes CI/CD pipeline that promotes the same tested images from QA to UAT to production, with health checks and rollbacks.</li>
+              <li>Fixed a least-privilege flaw where granting one API route silently granted every route sharing its permission, redesigning access as app-to-route grants rolled out behind fail-closed feature flags.</li>
+              <li>Contributed to the design of a Model Context Protocol (MCP) server architecture for infrastructure scaling, exposing internal APIs to LLM agents and investigating PKCE-based OAuth onboarding so users never handle a client secret.</li>
+              <li>Recognized by mentor and manager for matching an entire vendor team's output using AI-assisted development.</li>
             </ul>
           </div>
           <div class="project-card">
@@ -210,6 +218,16 @@
       <section id="projects" class="section">
         <h2>Projects</h2>
         <div class="project-grid">
+          <div class="project-card">
+            <h3>Nora, Research Policy Navigator</h3>
+            <p class="project-meta">Tech Lead, Client Project for UNC Research &middot; Aug 2026&ndash;Present</p>
+            <ul>
+              <li>Leading a 4-person team building a FastAPI, React/TypeScript, and PostgreSQL/pgvector app that gives UNC researchers cited answers to policy questions; designed the architecture, database schema, and API contract.</li>
+              <li>Integrated UNC SSO with session-cookie auth and role-based access control, plus Alembic migrations.</li>
+              <li>Set up GitHub Actions CI enforcing lint, migrations, Docker builds, and 100% backend test coverage.</li>
+              <li>Built and presented a RAG prototype with hybrid vector/BM25 retrieval, cross-encoder reranking, and a confidence gate that refuses to guess; reranking raised top-1 retrieval accuracy from 70% to 100%.</li>
+            </ul>
+          </div>
           <div class="project-card">
             <h3>Healthy Diet Finder</h3>
             <p class="project-meta">Full-Stack Web Application &middot; Jun&ndash;Aug 2025</p>
@@ -295,6 +313,8 @@
           <span class="skill-tag">GitHub Actions</span>
           <span class="skill-tag">CI/CD</span>
           <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">pgvector</span>
+          <span class="skill-tag">Vite</span>
           <span class="skill-tag">Linux</span>
           <span class="skill-tag">DBeaver</span>
           <span class="skill-tag">VS Code</span>
@@ -311,8 +331,10 @@
         <h3 class="skills-subheading">Libraries</h3>
         <div class="skills-list">
           <span class="skill-tag">SQLAlchemy</span>
+          <span class="skill-tag">Alembic</span>
           <span class="skill-tag">Pydantic</span>
           <span class="skill-tag">RxJS</span>
+          <span class="skill-tag">sentence-transformers</span>
           <span class="skill-tag">Pandas</span>
           <span class="skill-tag">NumPy</span>
           <span class="skill-tag">Matplotlib</span>
