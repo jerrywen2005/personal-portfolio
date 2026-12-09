@@ -220,13 +220,43 @@
         <div class="project-grid">
           <div class="project-card">
             <h3>Nora, Research Policy Navigator</h3>
-            <p class="project-meta">Tech Lead, Client Project for UNC Research &middot; Aug 2026&ndash;Present</p>
+            <p class="project-meta">Tech Lead, Client Project for UNC Research &middot; Aug&ndash;Dec 2026</p>
             <ul>
-              <li>Leading a 4-person team building a FastAPI, React/TypeScript, and PostgreSQL/pgvector app that gives UNC researchers cited answers to policy questions; designed the architecture, database schema, and API contract.</li>
-              <li>Integrated UNC SSO with session-cookie auth and role-based access control, plus Alembic migrations.</li>
+              <li>Led a 4-person team building a FastAPI, React/TypeScript, and PostgreSQL/pgvector app that lets UNC researchers browse, search, and ask questions about 197 research policies, with every answer cited; designed the architecture, database schema, and API contract, and handed it off to UNC Research in December 2026.</li>
+              <li>Built the RAG pipeline: hybrid BM25/vector retrieval, cross-encoder reranking with locally run models, and a confidence gate that refers questions to the right office instead of guessing.</li>
+              <li>Built the researcher feedback, saved-items, and admin analytics dashboard screens, plus session-cookie auth with role-based access control behind a swappable provider ready for UNC SSO.</li>
               <li>Set up GitHub Actions CI enforcing lint, migrations, Docker builds, and 100% backend test coverage.</li>
-              <li>Built and presented a RAG prototype with hybrid vector/BM25 retrieval, cross-encoder reranking, and a confidence gate that refuses to guess; reranking raised top-1 retrieval accuracy from 70% to 100%.</li>
+              <li>Gave a RAG tech talk with a live demo, where reranking raised top-1 retrieval accuracy from 70% to 100%.</li>
             </ul>
+            <div class="project-links project-links-grouped">
+              <div class="link-row">
+                <span class="link-label">Site &amp; videos</span>
+                <a href="https://523-research-policy-navigator-websi.vercel.app" class="project-link" target="_blank" rel="noopener">Project Website &rarr;</a>
+                <a href="https://youtu.be/fm2RD6Y5J54" class="project-link" target="_blank" rel="noopener">Final Demo &rarr;</a>
+                <a href="https://www.youtube.com/watch?v=oj2R8gpDwOo" class="project-link" target="_blank" rel="noopener">Setup Video &rarr;</a>
+                <a href="https://523-research-policy-navigator-websi.vercel.app/presentations" class="project-link" target="_blank" rel="noopener">All Presentations &rarr;</a>
+              </div>
+              <div class="link-row">
+                <span class="link-label">GitHub</span>
+                <a href="https://github.com/jerrywen2005/Nora-Research-Policy-Navigator" class="project-link" target="_blank" rel="noopener">Code &rarr;</a>
+                <a href="https://github.com/antonsun6/Research-Policy-Navigator-Website" class="project-link" target="_blank" rel="noopener">Team Website &rarr;</a>
+                <a href="https://github.com/jerrywen2005/Rag-Demo-Tech-Talk" class="project-link" target="_blank" rel="noopener">RAG Tech Talk Demo &rarr;</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>HeelTube</h3>
+            <p class="project-meta">Full-Stack Team Project, COMP 426 &middot; Fall 2026</p>
+            <ul>
+              <li>A YouTube-style video platform for the UNC community: sign up with an @unc.edu email, upload and watch videos, like, comment, and subscribe, with org channels for clubs and classes and Teacher, TA, and Officer badges.</li>
+              <li>Owned the architecture, database schema, REST API, pages, and deployment with Next.js, TypeScript, Drizzle ORM, Supabase (Postgres, Auth, Storage), and Vercel.</li>
+              <li>Centralized permission checks in the API with Row Level Security as a backstop, shared typed JSON contracts between the server and pages, and sent uploads straight to storage through signed URLs to get around Vercel's 4.5 MB request limit.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://heeltube-comp426-final-vkpr.vercel.app" class="project-link" target="_blank" rel="noopener">Live Site &rarr;</a>
+              <a href="https://youtu.be/VzFuldtE4b4" class="project-link" target="_blank" rel="noopener">Demo Video &rarr;</a>
+              <a href="https://github.com/jerrywen2005/heeltube-comp426-final" class="project-link" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
           </div>
           <div class="project-card">
             <h3>Healthy Diet Finder</h3>
@@ -236,6 +266,9 @@
               <li>Integrated Google Maps, Nutritionix, and OpenAI APIs for restaurant suggestions and meal planning.</li>
               <li>Implemented authentication, user history, and Docker-based containerization.</li>
             </ul>
+            <div class="project-links">
+              <a href="https://github.com/jerrywen2005/healthy-diet-finder" class="project-link" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
           </div>
           <div class="project-card">
             <h3>SmartStudy</h3>
@@ -245,7 +278,9 @@
               <li>Developed Angular/RxJS components for conversational Q&amp;A and TA dashboards.</li>
               <li>Delivered using Agile/DevOps workflows (GitHub PRs, branch protections, OpenShift webhooks) with CI/CD, Docker, and Kubernetes (OKD).</li>
             </ul>
-            <a href="https://www.youtube.com/watch?v=LosuTb2lOqo" class="project-link" target="_blank" rel="noopener">Watch Demo &rarr;</a>
+            <div class="project-links">
+              <a href="https://www.youtube.com/watch?v=LosuTb2lOqo" class="project-link" target="_blank" rel="noopener">Watch Demo &rarr;</a>
+            </div>
           </div>
           <div class="project-card">
             <h3>Premier League Player Value Analysis</h3>
@@ -269,6 +304,9 @@
             <ul>
               <li>Built a Flappy Bird-inspired game with customizable characters, dynamic difficulty, and physics-driven gameplay.</li>
             </ul>
+            <div class="project-links">
+              <a href="https://github.com/jerrywen2005/pigs-can-fly" class="project-link" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
           </div>
         </div>
       </section>
@@ -297,6 +335,8 @@
           <span class="skill-tag">FastAPI</span>
           <span class="skill-tag">Flask</span>
           <span class="skill-tag">React</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
           <span class="skill-tag">Angular</span>
           <span class="skill-tag">SwiftUI</span>
           <span class="skill-tag">SwiftData</span>
@@ -314,6 +354,8 @@
           <span class="skill-tag">CI/CD</span>
           <span class="skill-tag">PostgreSQL</span>
           <span class="skill-tag">pgvector</span>
+          <span class="skill-tag">Supabase</span>
+          <span class="skill-tag">Vercel</span>
           <span class="skill-tag">Vite</span>
           <span class="skill-tag">Linux</span>
           <span class="skill-tag">DBeaver</span>
@@ -332,6 +374,9 @@
         <div class="skills-list">
           <span class="skill-tag">SQLAlchemy</span>
           <span class="skill-tag">Alembic</span>
+          <span class="skill-tag">Drizzle ORM</span>
+          <span class="skill-tag">Zod</span>
+          <span class="skill-tag">React Query</span>
           <span class="skill-tag">Pydantic</span>
           <span class="skill-tag">RxJS</span>
           <span class="skill-tag">sentence-transformers</span>
